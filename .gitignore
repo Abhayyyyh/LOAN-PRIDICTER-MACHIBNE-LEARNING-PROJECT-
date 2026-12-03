@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data / local artifacts
+*.csv
+*.pkl
+*.joblib
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
